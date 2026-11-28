@@ -1,5 +1,11 @@
 <p align="center"><img src="./assets/cover.png" alt="Sanogo Oumar, élève ingénieur Cloud et IA" width="100%"></p>
 
+<p align="center">
+  <b>Engineering student in Computer Science @ INP-HB/ESIR</b><br>
+  MLOps | AI | Software engineering<br>
+  Application Security · Secure CI/CD · MLOps . AI integration
+</p>
+
 ## Salut, moi c'est Oumar 👋
 
 <p>
@@ -8,8 +14,8 @@
   <a href="https://github.com/oumarsanogoc225-code"><img src="https://img.shields.io/github/followers/oumarsanogoc225-code?style=for-the-badge&logo=github&label=Follow" alt="Followers GitHub"></a>
 </p>
 
-- 🎓 Élève ingénieur en informatique, **Systèmes d'information**, à l'**INP-HB** (Côte d'Ivoire) et à l'**ESIR** (Rennes)
-- ☁️ Je travaille sur le **cloud**, l'**IA** et le **génie logiciel**
+- 🎓 Élève ingénieur en informatique, spécialité **Systèmes d'information**, à l'**École supérieure d'ingénieurs de Rennes (ESIR)**
+- ☁️ Mes domaines de prédilection : le **cloud**, l'**IA** et le **génie logiciel**
 - 🏢 Fondateur de **Xsolus**, conception de solutions numériques et logicielles
 
 ## 🛠️ Stack
@@ -25,14 +31,12 @@
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 
 ## 🚀 Projets
 
 | Projet | Description |
 |---|---|
-| **IA générative privée** | IA locale basée sur les LLM pour l'INP-HB |
+| **IA générative privée** | Prototype d'IA locale basée sur les LLM pour l'INP-HB |
 | **KOSALEM** | Plateforme agricole IoT / IA pour la Côte d'Ivoire (Lead Tech, architecte et DevOps) |
 | **SANIYA** | Gestion et commercialisation pour ateliers de couture (en développement) |
 | **[GEP-MCI](https://gepmci.inphb.ci)** | Plateforme d'inscription en ligne aux formations du laboratoire GEP-MCI, INP-HB (NestJS, Angular) |
